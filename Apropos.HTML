@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A propos de nous</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white;
+        }
+        header {
+            background-color: white;
+            color: white;
+            padding: 10px;
+            height: 170px;
+
+        }
+
+        /* Galerie */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+        .gallery img {
+            width: 113%;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* Liens */
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 80px;
+            text-decoration: none;
+            font-weight: bold;
+
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Publicité */
+        .ads {
+            background-color: #708090;
+            padding: 15px;
+            margin: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-top: 65px;
+            color: white;
+        }
+
+        .ads img {
+            max-width: 100%;
+            height: auto;
+        }
+
+
+        /* Logo et texte */
+
+        {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.horizontal-container {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2px;
+  width: 85%;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.Content {
+  text-align: left;
+  background-color: white;
+  height: 70px;
+  margin-bottom: 30px;
+  width: 90%;
+}
+
+.title {
+  font-size: 30px;
+  color: #4f50c5;
+  margin: 0;
+  font-family: Arial Black;
+  margin-right: 360px;
+}
+
+.description {
+  font-size: 24px;
+  color: #37ab8e;
+  margin-top: 10px;
+  font-family: Berlin Sans FB;
+  margin-right: 400px;
+}
+
+div {
+            background-color: #444;
+            padding: 1px;
+            text-align: center;
+            font-size: 17px;
+            padding-top: 9px;
+        }
+
+        div a {
+            color: white;
+            margin: 0 40px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        div a:hover {
+            text-decoration: underline;
+        }
+
+
+            /* Conteneur principal */
+    .container {
+      display: flex; /* Aligne les divs horizontalement */
+      align-items: center; /* Centrage vertical */
+      height: 25vh; /* Hauteur de la fenêtre */
+      background-color: #73ebff;
+    }
+
+    /* Style des divs */
+    .box {
+      width: 250px;
+      height: 220px;
+      background-color: #4CAF50;
+      color: white;
+      margin-right: 30px;
+      padding-right: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    /* Effet au survol */
+    .box:hover {
+      transform: scale(1.1);
+    }
+
+{  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Pied de page */
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.social-links {
+  margin-top: 10px;
+}
+
+.social-icon {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 10px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.social-icon.facebook:hover {
+  background-color: #3b5998;
+}
+
+.social-icon.twitter:hover {
+  background-color: #1da1f2;
+}
+
+.social-icon.instagram:hover {
+  background-color: gold;
+}
+.social-icon.Telegram:hover {
+  background-color: #1c97b3;
+}
+.social-icon.x:hover {
+  background-color: black;
+}
+.social-icon.Youtube:hover {
+  background-color: red;
+}
+
+
+
+
+
+{ font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: #add8e6;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+header {
+    background: white;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+main {
+    padding: 2rem;
+}
+
+.about, .team {
+    margin-bottom: 2rem;
+}
+
+h1, h2 {
+    margin-bottom: 1rem;
+}
+
+.team {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 1rem;
+    text-align: center;
+    width: calc(76% - 1rem);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.team-member img {
+    max-width: 100px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    background: #333;
+    color: #fff;
+}
+
+
+
+
+
+
+/* Commentaires pour les balises */
+    </style>
+</head>
+<body>
+    <!-- Logo et texte -->
+<header><center>
+  <div class="horizontal-container">
+    <img src="aeeaaa540dd302f6d3706fb8140344fa.png" alt="Logo" class="logo" style="width: 150px; height: 110px; ">
+    <div class="Content">
+      <h1 class="title">A propos de nous</h1>
+      <p class="description">Grande bibliothhèque informatique  </p>
+    
+    </div>
+  </div></center>
+</header>  
+</center><a href="Acueil.html" ><img src="Diretion.jpg " style="width: 50px; height: 30px; "> </a>
+
+
+<main>
+        <section class="about">
+           
+              <h2 style="color: #2349ff; margin-left: 181px;  ">Notre Mission</h2>
+              
+            <p style="color: #0974ff; " >Nous sommes dédiés à fournir des solutions innovantes pour améliorer la vie quotidienne de nos clients.<br>
+              Notre bibliothèque vous fournit informatiques,
+              nous sommes en R.D.Congo et en ligne nous sommes<br> partout.</p><h2 style="color: #ef3600 ; margin-left: 708px; " >Formation</h2>
+            <p style="color:#007af6 ; margin-left: 400px;">
+                Nous formons les gents en ligne en informatiques partir de 12 ans plus dans les domaines diffirents et le brevet sera donner à celui qui a suivi la formation jusqu’à la fin.
+            </p>
+           </center>
+        </section>
+        <section class="team">
+            <h2 style="color: #40bd00; ">Notre Équipe</h2>
+
+
+
+              <div class="content" style="color: white; background-color: #73ebff; width: 80%; ">
+
+      <div  class="container">
+
+
+    <a href="ww" style="margin: 20px; margin-right: 20px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 150px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p style="margin-left: 45px;" >ERIC Masiya<br> conpcepteur et fondateur</p>
+    </a>
+
+   <a href="ww" style="margin: 20px; ">
+    <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Maxilien Mubidi<br> technicien</p>
+    </a>
+    <a href="ww" style="margin: 10px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Isabel Kapinga<br> conceptrice</p>
+    </a>
+
+    <a href="ww" style=" margin-left: 6px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Aimernece ghiton<br> Développeur</p>
+    </a>
+  </div>
+  </div>
+        </section>
+    </main>
+    <center>
+  <div style="border-radius: 20px; " class="horizontal-container">
+    <img src="aeeaaa540dd302f6d3706fb8140344fa.png" alt="Logo" class="logo" style="width: 150px; height: 110px; ">
+    <div class="Content">
+      <h4 style="font-size: 18px; " class="title">Les livres </h4>
+      disponible
+      
+    
+    </div>
+     <img src="Book.jpg" alt="Logo" class="logo" style="width: 150px; height: 110px; ">
+    <div class="Content">
+      <h4 style="font-size: 18px; " class="title">Les cours</h4>
+      disponible
+          
+    </div>
+  </div></center>
+
+
+
+  <br><br>
+
+  
+
+
+
+  <!-- Pied de page -->
+
+  <footer class="footer">
+    <p style="padding-left: 300px; color: #35ff80; font-size: 18px">&copy; Explorez et connectez-vous avec nous via les réseaux sociaux.</p> <p style="padding-left: 180px; color: #a7fbff; ">Haut de page</p>
+
+<a href="#" style="margin-left: 1099px; color: #67fff3; font-size: 18px; "> <img src="OIP.jpeg" style="width: 20px; height: 20px; "> </a>
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank" class="social-icon facebook">
+        <img src="th.webp" style="width: 34px; height: 30px; ">
+      </a>
+      <a href="https://twitter.com" target="_blank" class="social-icon x">
+        <img src="télécharger (3).webp" style="width: 34px; height: 30px; ">
+      </a>
+      <a href="https://tagram.com" target="_blank" class="social-icon instagram">
+        <img src="télécharger (4).webp" style="width: 34px; height: 30px; ">
+      </a>
+      <a href="https://instagram.com" target="_blank" class="social-icon Telegram">
+        <img src="télécharger (2).webp" style="width: 34px; height: 30px; ">
+      </a>
+      <a href="https://instagram.com" target="_blank" class="social-icon Youtube">
+        <img src="OIP (1).webp" style="width: 34px; height: 30px; ">
+      </a>
+
+    </div>
+  </footer>
+  
+
+
+
+
+<!-- JavaScript pour afficher un clic sur image -->
+<script>
+
+
+</script>
+</body>
+</html>

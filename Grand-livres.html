@@ -1,0 +1,659 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lives</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: white;
+        }
+
+        header {
+            background-color: teal;
+            color: white;
+            padding: 10px;
+            display: flex;
+            height: 90px;
+         
+            
+           
+        }
+
+        /* Galerie */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            margin-left: 60px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s;
+
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Liens */
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 65px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Publicité */
+        .ads {
+            background-color: #008097;
+            padding: 15px;
+            margin: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .adsx {
+            background-color: teal;
+            padding: 15px;
+            margin: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .ads img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Barre de cherche */
+
+     {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background-color: teal;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+    }
+
+
+    input[type="text"] {
+      width: 80%;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 10px 15px;
+      font-size: 16px;
+      background-color: #6200ea;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #3700b3;
+    }
+
+    .warning {
+      color: red;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    </style>
+</head>
+<body>
+
+<header>
+   <img src="Book.jpg" style="width: 70px; height: 70px; display: flex; margin-left: 10px;"> <h1 style=" margin-right: 1080px; font-size: 30px; display: flex; margin-left: 3px;">Documents PDF</h1>
+</header>
+
+<!-- Liens de navigation -->
+<nav>
+     <a href="Acueil.html"><img src="Diretion.jpg" style="width: 60px; height: 32px; margin-right: 900px;"></a>
+    <a href="https:" style="margin-left: 0px; ">Formation</a>
+    <a href="https://example.com/photos" style="margin-left: 99px; ">Cours</a>
+    <a href="https://example.com/contact">Contact</a>
+</nav>
+<div style="width: 100%; height: 50px; background-color: chocolate; color: blue; ">
+
+
+
+
+
+
+     <!--BARRE DE RECHERCHE-->
+
+          <div style=" width: 450px; display: flex; margin-left: 1200px;" class="search-container" >
+    <input type="text" id="searchBar" placeholder="Recherchez un livre ou un cours...">
+    <button onclick="searchBook()">Rechercher</button>
+    <p id="result"></p>
+  </div>
+
+</div>
+
+<div class="ads">
+
+    <div style=" background-color: #bdb76b; : 100%; height: 100px; display: flex; border-radius: 5px;">
+        <div style="background-color: black; width: 780px; height: 80px; margin-left: 200px; margin: 10px; ">
+
+
+            <h1 style="color: white; ">Centre de téléchargement</h1>
+        </div> <p style="color: blue; font-size: 42px; ">Consulter les livres gratuitement</p>
+    </div>
+    <div style="background-color: teal; width: 100%; height: 44px; color: white; text-align: right; margin-right: 25px; ">
+    <h2>Documents et Tutoriels ce grantuit</h2>
+</div><br>
+
+
+
+
+
+<!-- Publicité -->
+<div class="adsx">
+     <h1 style=" color: gold; font-size: 30px;">Tous les livres disponible</h1>
+    
+
+    <!--commantaires pour livres-->
+    <div style="width: 100%; height: 2500px; background-color: teal; display: flex; border-radius: 6px; ">
+
+        <div style="width: 410px; height: 2005px; background-color: black; margin-right: 4px; border-radius: 5px; border: 1px solid #010019;">
+          <p style=" color: #fa8072; font-size: 30px ;">Bibliothèque</p>
+
+          <center><div style="width: 95%; height: 150px; background-color:#fff5ee;border-radius: 10px; ">
+               <p style=" font-size: 20px; padding: 8px; color: red;">Informations</p>
+               Vous pouvez consulter les livres gratuitement sur notre plateforme et télécharger aussi les contenus.
+               Les documrnts sont disponible dans tous les domaines informatiques.
+          </div></center>
+             <img src="Eric Masiya Ing.webp" style="width: 350px;height: 200px; padding-top: 30px; ">
+             <center>
+               <div style="width: 95%; height: 190px; background-color:#fff5ee;border-radius: 10px; ">
+               <p style=" font-size: 20px; padding: 8px; color: green;">Les documents format PDF</p>
+               <img src="picto-telecharger.png " style="width: 50px;height: 50px; ">
+               <a href="R" style=" font-size: 23px;">Téléchargements PDF</a>
+               <br> <br>Les tutoriels sont disponile pour  vous aidez, vidéos en ligne.
+               <a href="R" style=" font-size: 23px; text-align: center;">Voir les tutoriels</a>
+               </div></center>
+
+
+               <center>
+               <div style="width: 95%; height: 190px; background-color:#fff5ee;border-radius: 10px; margin: 10px;">
+               <a href="R" style=" font-size: 23px; padding: 10px;">Comment créer un site web dynamique dans 5 munites</a>
+               <br> <br>Créer les apps Android.
+               <a href="R" style=" font-size: 23px; text-align: center;"> Créer une application Android</a>
+               </div></center>
+
+
+               <center>
+               <div style="width: 95%; height: 690px; background-color:#fff5ee;border-radius: 10px; margin: 10px;">
+                    <p style=" font-size: 40px; padding: 8px; color: green;">Autres documents pdf</p>
+               <a href="R" style=" font-size: 23px; padding: 10px;">Cours PDF</a>
+               <br> <br>
+               <ul>
+                    <li><a href="R" style=" font-size: 23px; text-align: center; margin-right : 10px;"> Les livres informatiques</a></li><br>
+                    <li><a href="R" style=" font-size: 23px; text-align: center;"> Montages vidéos</a></li><br>
+                    <li><a href="R" style=" font-size: 23px; text-align: center;"> Créations des affiches</a></li><br>
+                    <li><a href="R" style=" font-size: 23px; text-align: center;"> Mixage studio</a></li>
+               </ul>
+               </div></center>
+        </div>
+
+        
+
+
+        <div style="width: 1130px; height: 2400px; background-color: white; border-radius:
+         5px; border: 1px solid #010019;">
+
+                      <div style="display: flex; background-color: white; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">
+
+                                <img src="aeeaaa540dd302f6d3706fb8140344fa.png" style="width: 150px; height: 180; ">
+
+
+                              </div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">
+
+                                <img src="20210710_163454.jpg" style="width: 150; height: 185; ">
+
+
+                              </div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Visuel basic(VB net)
+                         </a>
+                           
+                      </div>
+
+
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                           
+                      </div>
+                      <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+                      </div>
+                       <div style="display: flex; background-color: #fff5ee; width: 1130px; height: 240px ;">
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">2</div>
+                              Langage C++
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">3</div>
+                              Langage C
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">4</div>
+                              C-sharp (C#)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">5</div>
+                              Programmation<br> Mobile (Android)
+                         </a>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">6</div>
+                              Programmation web
+                         </a><br>
+
+                         <a href="sww">
+                              <div style="width: 150px; height: 180px; background-color: #ffdab9; margin-left:13px; margin: 5px;">1</div>
+                              Phyton
+                         </a>
+         </div>
+
+          <a href="s"> <p style="font-size: 25px; margin-left: 800px; ">
+               <img src="Screenshot 2025-12-01 151322.jpg" style=" width: 75px; height: 25px; padding-top: 20px;">
+          </p></a>
+
+  <!-- Barre de recherche javascript-->    
+  <script>
+    // JavaScript pour gérer la recherche et bloquer les téléchargements
+    function searchBook() {
+      const query = document.getElementById('searchBar').value;
+      if (query.trim() === "") {
+        document.getElementById('result').innerText = "Veuillez entrer un terme de recherche.";
+      } else {
+        document.getElementById('result').innerText = `Résultats pour "${query}" (fonctionnalité de recherche à implémenter).`;
+      }
+    }
+
+    // Empêcher le téléchargement
+    document.addEventListener('click', function(event) {
+      if (event.target.tagName === 'A' && event.target.hasAttribute('download')) {
+        event.preventDefault();
+        alert("Le téléchargement de ce fichier est désactivé !");
+      }
+    });
+  </script>
+
+    </div>
+</div>
+
+<!-- JavaScript pour afficher un clic sur image -->
+<script>
+    document.querySelectorAll('.gallery img').forEach(img => {
+        img.addEventListener('click', () => {
+            alert("Vous avez cliqué sur : " + img.alt);
+        });
+    });
+
+
+    

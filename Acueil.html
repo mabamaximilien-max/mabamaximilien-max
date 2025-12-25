@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenu à la bibliothè</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #8fbc8f;
+        }
+        header {
+            background-color: #46c27c;
+            color: white;
+            padding: 10px;
+            height: 170px;
+
+        }
+
+        /* Galerie */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            padding: 30px;
+        }
+        .gallery img {
+            width: 113%;
+            height: auto;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* Liens */
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 80px;
+            text-decoration: none;
+            font-weight: bold;
+
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Publicité */
+        .ads {
+            background-color: #708090;
+            padding: 15px;
+            margin: 20px;
+            text-align: center;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            margin-top: 65px;
+            color: white;
+        }
+
+        .ads img {
+            max-width: 100%;
+            height: auto;
+        }
+
+
+        /* Logo et texte */
+
+        {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.horizontal-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2px;
+  width: 85%;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.Content {
+  text-align: left;
+  background-color: white;
+  height: 70px;
+  margin-bottom: 30px;
+  width: 100%;
+}
+
+.title {
+  font-size: 30px;
+  color: #4f50c5;
+  margin: 0;
+  font-family: Arial Black;
+  margin-right: 360px;
+}
+
+.description {
+  font-size: 24px;
+  color: #37ab8e;
+  margin-top: 10px;
+  font-family: Berlin Sans FB;
+  margin-right: 400px;
+}
+
+div {
+            background-color: #444;
+            padding: 1px;
+            text-align: center;
+            font-size: 17px;
+            padding-top: 9px;
+        }
+
+        div a {
+            color: white;
+            margin: 0 40px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        div a:hover {
+            text-decoration: underline;
+        }
+
+
+            /* Conteneur principal */
+    .container {
+      display: flex; /* Aligne les divs horizontalement */
+      align-items: center; /* Centrage vertical */
+      height: 30vh; /* Hauteur de la fenêtre */
+      background-color: #333;
+    }
+
+    /* Style des divs */
+    .box {
+      width: 250px;
+      height: 220px;
+      background-color: #4CAF50;
+      color: white;
+      margin-right: 30px;
+      padding-right: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    /* Effet au survol */
+    .box:hover {
+      transform: scale(1.1);
+    }
+
+{  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Pied de page */
+.footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.social-links {
+  margin-top: 10px;
+}
+
+.social-icon {
+  text-decoration: none;
+  color: #fff;
+  margin: 0 10px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.social-icon.facebook:hover {
+  background-color: #3b5998;
+}
+
+.social-icon.twitter:hover {
+  background-color: #1da1f2;
+}
+
+.social-icon.instagram:hover {
+  background-color: gold;
+}
+.social-icon.Telegram:hover {
+  background-color: #1c97b3;
+}
+.social-icon.x:hover {
+  background-color: black;
+}
+.social-icon.Youtube:hover {
+  background-color: red;
+}
+
+
+
+
+
+{ font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  background-color: #add8e6;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  margin: 10px;
+  max-width: 300px;
+}
+
+.footer-section h3 {
+  border-bottom: 2px solid #fff;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin: 5px 0;
+}
+
+.footer-section p {
+  margin: 5px 0;
+}
+
+/* Action Photos */
+{
+  font-family: Arial, sans-serif;
+  text-align: center;
+  
+  margin: 0;
+}
+
+.slideshow-container {
+  position: relative;
+  max-width: 100%;
+  margin: auto;
+  overflow: hidden;
+
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 90%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.fade {
+  animation: fadeEffect 1.2s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.social{
+  text-decoration: none;
+  color: #fff;
+  margin: 0 10px;
+  padding: 10px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+.social:hover {
+  background-color: #00ef29;
+  height: 80px;
+
+}
+
+/* Commentaires pour les balises */
+    </style>
+</head>
+<body>
+    <!-- Logo et texte -->
+<header><center>
+  <div class="horizontal-container">
+    <img src="aeeaaa540dd302f6d3706fb8140344fa.png" alt="Logo" class="logo" style="width: 150px; height: 110px; ">
+    <div class="Content">
+      <h1 class="title">Grande Bibliothèque Informatique</h1>
+      <p class="description">Explorez notre collection de livres et de cours</p>
+    
+    </div>
+  </div></center>
+</header>
+
+<!-- Liens de navigation -->
+<nav>
+    <a href="#">Accueil</a>
+    <a href="Apropos.html">A-propos de nous</a>
+    <a href="contactez-nous.html">Contactez-nous</a>
+    
+</nav>
+
+<!-- Galerie d'images -->
+<section class="gallery">
+
+<!-- Action photos-->
+
+<div style="width: 100%; height: 160px; background-color: #8fbc8f; ">
+  
+<div class="slide fade">
+      <img src="eric.jpg" alt="Image 1">
+    </div>
+    <div class="slide fade">
+      <img src="Logo.webp" alt="Image 2">
+    </div>
+    <div class="slide fade">
+      <img src="Book.jpg" alt="Image 3">
+    </div>
+
+</div>
+
+    <ul style="font-size: 20px; color: #1d3ed6; ">
+        <li>La consultation des livres et des cours sont gratuite. </li><br>
+        <li>Tous les livres sont disponibles.</li>
+    </ul> </h4>
+    <img src="20210710_163454.jpg" alt=" La photo 2 merçi. Ingénieur Eric masiya programmeur et concepteur en informatique, contact: 0744748888" style="width: 250px; height: 280px; ">
+    <h1>Bibliothèque en ligne pour tous vos besoins éducatifs informatiques.</h1>
+
+    <img src="aeeaaa540dd302f6d3706fb8140344fa.png" alt=" La photo 3 merçi. Ingénieur Eric masiya programmeur et concepteur en informatique, contact: 0744748888" style="width: 200px; height: 200px; ">
+</section><h5></h5>
+
+       <center><p style="color: gold; font-size: 18px; ">
+         Il existe plusieurs livres et cours informatiques que vous pouvez consulter et télécharger sur<br> notre bibliothèque en ligne,les grands informatiques livres, les examens corrigés. Les travaux de fin de cycle, les TP corrigés sont disponible.
+        </p></center>
+
+<div style="width: 1000px; height: 90px; background-color: #00545e; font-size: 15px; font-family: sans-serif;
+ margin-left: 300px; ">
+
+     <h3 style="color: white; font-size: 23px; color: #a7fbff; "><center>
+     Consulter les livres ici 
+     </center></h3> 
+
+<!--commentaire la balise nav toujour-->
+     <div class="Livres" style="width: 100%; height: 65px; background-color: #444; margin-right: 3px; font-size: 17px;" >
+        <a href="Grand-livres.html">Livres</a>
+        <a href="dd">Cours</a>
+        <a href="dd">Exercices et résolutions</a>
+        <a href="dd">TP corrigés</a>
+        <a href="dd">Examens corrigés</a><br><br>
+        <a href="dd" style="margin-right: 830px; ">Mémoires</a>
+        
+</div>
+ </div><br><br><br><br><br>
+
+                     <!-- Autres livres-->
+
+  <div class="content" style="color: white; background-color: white; ">
+
+    <p class="text" style=" font-family: sans-serif;"><h2 style=" color:#09bbff ;">Autres documents</h2> </p> 
+
+      <div class="container">
+
+     <a href="ww" style="margin: 0px; margin-left: 9.1px;">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #333; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 1</p>
+    </a>
+
+    <a href="ww" style="margin: 0px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #333; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 2</p>
+    </a>
+
+    <a href="ww" style="margin: 0px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 3</p>
+    </a>
+
+   <a href="ww" style="margin: 0px; ">
+    <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 4</p>
+    </a>
+    <a href="ww" style="margin: 0px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 5</p>
+    </a>
+
+    <a href="ww" style=" margin-left: 6px; ">
+      <div class="box" onclick="showMessage('La photo Merci, Ingéieur Eric Masiya concepteur. contact: 2893938')" style="background-color: #708090; width: 65px; height: 112px; margin-left: 80px;">
+     <img src="Biblio.webp" alt="Logo" class="logo" style="width: 250px; height: 130px; border-radius: 15px; ">
+    </div><p>Lives 6</p>
+    </a>
+  </div>
+  </div>
+
+
+  <div style="background-color: #fce8b6; width: 750px; height: 110px; "><center>
+      <div style="background-color: white; width: 400px; height: 26px; font-size: 26px; color: green; padding-bottom: 16px; ">
+        <em> Télécharge les outils (Logiciels)</em>
+      </div>
+      <div class="container" style="background-color: #fce8b6; width: 400px; height: 30px; margin: 5px;">
+    <img src="picto-telecharger.png" alt="Logo" class="logo" style="width: 42px; height: 42px; padding-left: 40px; margin-left: 0px; ">
+    <p class="text"><a href="ff" class=" social" style="color: blue; font-size: 18px; margin-right: 0px;">
+      Télécharger
+    </a> </p>
+  </div>
+    </center>
+  </div>
+
+  <div style="background-color: #baf7ff; width: 600px; height: 100px; font-size: 19px; color: #2abebc; padding-bottom: 16px; margin-left: 700px; border-radius: 10px; ">
+        <em><p style="color: #0082e9; font-size: 20px; margin-top: 10px; ">FORMATION EN LIGNE</p> Comment aprendre à coder avec les langages informatiques.<br> Clique ici<a href="jj" style="color: blue; margin-left: 5px; ">Codages.</a><a href="ss" style="font-size: 17px; color: #0913ff; ">Cours en ligne</a>
+</em>
+  </div>
+  <center>
+
+    <div style="width: 90%; height: 100px; background-color: #8fbc8f; ">
+
+      <center>
+<div style="width: 90px; height: 100px; background-color: #8fbc8f ; " class="slide fade" >
+      <img src="eric.jpg" alt="Image 1">
+    </div>
+    <div style="width: 70px; height: 90px; background-color: #8fbc8f; " class="slide fade">
+      <img src="Logo.webp" alt="Image 2">
+    </div>
+    <div style="width: 70px; height: 90px;background-color: #8fbc8f; margin-top: ; " class="slide fade">
+      <img src="Book.jpg" alt="Image 3">
+    </div>
+  </center> <a href="ss" style="margin-top: 10px; ">Scientifique</a>
+</div>
+
+
+  
+</center>
+
+
+  <br><br>
+
+  
+
+
+
+  <!-- Pied de page -->
+
+  <footer class="footer">
+    <p style="padding-left: 300px; color: #35ff80; font-size: 18px">&copy; Explorez et connectez-vous avec nous via les réseaux sociaux.</p> <p style="padding-left: 180px; color: #a7fbff; ">Haut de page</p>
+
+<a href="#" style="margin-left: 1099px; color: #67fff3; font-size: 18px; "> <img src="OIP.jpeg" style="width: 20px; height: 20px; "> </a>
+    <div class="social-links">
+      <a href="https://facebook.com" target="_blank" class="social-icon facebook">Facebook</a>
+      <a href="https://twitter.com" target="_blank" class="social-icon x">X</a>
+      <a href="https://instagram.com" target="_blank" class="social-icon instagram">Instagram</a>
+      <a href="https://instagram.com" target="_blank" class="social-icon Telegram">Telegram</a>
+      <a href="https://instagram.com" target="_blank" class="social-icon Youtube">Youtube</a>
+
+    </div>
+  </footer>
+  
+
+    <!-- Pied de page 2 -->
+  <footer class="footer">
+    <div class="footer-section">
+      <h3 style="color: #0096a4; ">À propos</h3>
+      <p >Bibliothèque en ligne pour tous vos besoins éducatifs informatiques.</p>
+    </div>
+    <div class="footer-section">
+      <h3 style="color: #0096a4; ">Livres populaires</h3>
+      <ul id="book-list">
+        <!-- Les livres seront ajoutés ici via JavaScript -->
+      </ul>
+    </div>
+    <div class="footer-section">
+
+      <h3 style="color: #0096a4; ">Contact</h3>
+      <p>Email : grande@bibliotheque-informatique.com</p>
+      <p>Téléphone : +243 123 456 789</p>
+    </div>
+       <p><p style="margin-right:860px; color: #6dfcff; margin-left: 150px; font-size: 12px">&copy; 2026 MonSiteWeb. Tous droits réservés.  Eric Masiya</p>
+  </footer>
+
+
+
+<!-- JavaScript pour afficher un clic sur image -->
+<script>
+    document.querySelectorAll('.gallery img').forEach(img => {
+        img.addEventListener('click', () => {
+            alert("Bonjour, vous avez cliqué sur : " + img.alt);
+        });
+    });
+
+    // Fonction pour afficher un message lors du clic sur une div
+function showMessage(divName) {
+  alert(`Bonjour, vous avez cliqué sur ${dvName} !`);
+}
+
+// Pied de page
+document.querySelectorAll('.social-icon').forEach(icon => {
+  icon.addEventListener('click', () => {
+    alert(`Vous allez être redirigé vers ${icon.textContent}`);
+  });
+});
+
+
+
+
+
+// script.js
+document.addEventListener("DOMContentLoaded", () => {
+  const books = [
+    "Le Petit Prince - Antoine de Saint-Exupéry",
+    "1984 - George Orwell",
+    "L'Alchimiste - Paulo Coelho",
+    "Les Misérables - Victor Hugo",
+    "Harry Potter - J.K. Rowling"
+  ];
+
+  const bookList = document.getElementById("book-list");
+
+  books.forEach(book => {
+    const listItem = document.createElement("li");
+    listItem.textContent = book;
+    bookList.appendChild(listItem);
+  });
+});
+
+
+
+
+let slideIndex = 0;
+
+function showSlides() {
+  const slides = document.querySelectorAll(".slide");
+  slides.forEach((slide) => (slide.style.display = "none")); // Cache toutes les images
+  slideIndex++;
+  if (slideIndex > slides.length) slideIndex = 1; // Réinitialise à la première image
+  slides[slideIndex - 1].style.display = "block"; // Affiche l'image actuelle
+  setTimeout(showSlides, 3000); // Change d'image toutes les 3 secondes
+}
+
+document.addEventListener("DOMContentLoaded", showSlides);
+
+
+
+</script>
+</body>
+</html>
